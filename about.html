@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Golden Crust Bakery</title>
+  <meta name="description" content="Learn the story behind Golden Crust Bakery — our passion for artisan baking, our team, and our values.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="offer-banner">
+    <i class="fas fa-gift me-2"></i> Free delivery on orders over $40 this week! Use code <strong>FRESH40</strong>
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="fas fa-bread-slice"></i> Golden Crust
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+          <i class="fas fa-shopping-basket me-1"></i> Cart
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Our Story</h1>
+      <p class="lead mb-0 opacity-90">From a family kitchen to the heart of the neighborhood.</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 fade-in">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80" alt="Baking process" class="img-fluid rounded-4 shadow" style="min-height:400px;object-fit:cover;width:100%;" loading="lazy">
+        </div>
+        <div class="col-lg-6 fade-in">
+          <span class="subtitle" style="color:var(--primary)">Since 2012</span>
+          <h2 class="mb-3">A Passion for Real Bread</h2>
+          <p class="text-muted">Golden Crust was born when Maria and Tomas brought their grandmother’s recipes from a small village bakery in Europe to a tiny storefront on Baker Street. What started with three loaves a day quickly became a neighborhood obsession.</p>
+          <p class="text-muted">Today we still mill some of our own flour, ferment our doughs slowly, and bake in traditional stone ovens. We believe great bread needs time, quality ingredients, and care — never shortcuts.</p>
+          <div class="d-flex gap-4 mt-4">
+            <div>
+              <h3 class="text-primary mb-0" style="color:var(--primary)!important">14+</h3>
+              <small class="text-muted">Years</small>
+            </div>
+            <div>
+              <h3 class="text-primary mb-0" style="color:var(--primary)!important">50+</h3>
+              <small class="text-muted">Daily Items</small>
+            </div>
+            <div>
+              <h3 class="text-primary mb-0" style="color:var(--primary)!important">12k+</h3>
+              <small class="text-muted">Customers</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section-padding" style="background:#faf6f0;">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="subtitle">What We Stand For</span>
+        <h2>Our Values</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 fade-in">
+          <div class="contact-info-card h-100">
+            <div class="icon"><i class="fas fa-leaf"></i></div>
+            <h5>Quality Ingredients</h5>
+            <p class="text-muted mb-0">Organic flour, European butter, local eggs and seasonal fruit. No artificial additives or preservatives.</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="contact-info-card h-100">
+            <div class="icon"><i class="fas fa-clock"></i></div>
+            <h5>Time-Honored Methods</h5>
+            <p class="text-muted mb-0">Long fermentation, hand-shaping, and wood-fired stone ovens create flavor you simply can’t rush.</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="contact-info-card h-100">
+            <div class="icon"><i class="fas fa-users"></i></div>
+            <h5>Community First</h5>
+            <p class="text-muted mb-0">We support local farmers, hire from the neighborhood, and donate leftover bread to food banks daily.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="subtitle">The People Behind the Oven</span>
+        <h2>Meet Our Team</h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4 col-sm-6 fade-in">
+          <div class="team-card">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Maria Rodriguez">
+            <h5>Maria Rodriguez</h5>
+            <p class="text-primary mb-2" style="color:var(--primary)!important">Founder & Head Baker</p>
+            <p class="text-muted small">Trained in Lyon. Believes every loaf should tell a story.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6 fade-in">
+          <div class="team-card">
+            <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Tomas Rodriguez">
+            <h5>Tomas Rodriguez</h5>
+            <p class="text-primary mb-2" style="color:var(--primary)!important">Co-Founder & Pastry Chef</p>
+            <p class="text-muted small">Master of laminated dough and the perfect croissant.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6 fade-in">
+          <div class="team-card">
+            <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Sophie Chen">
+            <h5>Sophie Chen</h5>
+            <p class="text-primary mb-2" style="color:var(--primary)!important">Cake Artist</p>
+            <p class="text-muted small">Turns celebrations into edible works of art.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section-padding" style="background:#faf6f0;">
+    <div class="container">
+      <div class="section-title fade-in">
+        <span class="subtitle">Behind the Scenes</span>
+        <h2>Life at the Bakery</h2>
+      </div>
+      <div class="row g-3">
+        <div class="col-md-4 col-6 fade-in">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=80" alt="Fresh bread" loading="lazy">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        <div class="col-md-4 col-6 fade-in">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&q=80" alt="Croissants" loading="lazy">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        <div class="col-md-4 col-6 fade-in">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=500&q=80" alt="Baking" loading="lazy">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        <div class="col-md-4 col-6 fade-in">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80" alt="Cake" loading="lazy">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        <div class="col-md-4 col-6 fade-in">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500&q=80" alt="Cookies" loading="lazy">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        <div class="col-md-4 col-6 fade-in">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=500&q=80" alt="Bakery interior" loading="lazy">
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="cta-section fade-in">
+        <h2>Come Taste the Difference</h2>
+        <p>Visit us on Baker Street or order online for pickup and delivery.</p>
+        <a href="menu.html" class="btn-primary-custom" style="background:white;color:var(--primary);">Browse Our Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand"><i class="fas fa-bread-slice me-2"></i>Golden Crust</div>
+          <p class="mb-3">Artisan bakery crafting the finest breads, pastries, and cakes with passion since 2012.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html">Home</a></li>
+            <li class="mb-2"><a href="menu.html">Menu</a></li>
+            <li class="mb-2"><a href="about.html">About Us</a></li>
+            <li class="mb-2"><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Opening Hours</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2">Mon – Fri: 7:00 AM – 7:00 PM</li>
+            <li class="mb-2">Saturday: 8:00 AM – 6:00 PM</li>
+            <li class="mb-2">Sunday: 8:00 AM – 3:00 PM</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h5>Visit Us</h5>
+          <p class="mb-1"><i class="fas fa-map-marker-alt me-2"></i> 124 Baker Street, Downtown</p>
+          <p class="mb-1"><i class="fas fa-phone me-2"></i> (555) 234-5678</p>
+          <p><i class="fas fa-envelope me-2"></i> hello@goldencrust.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; 2026 Golden Crust Bakery. All rights reserved.
+          <span class="sample-badge">Sample Website We Create</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="offcanvas offcanvas-end offcanvas-cart" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title"><i class="fas fa-shopping-basket me-2"></i>Your Cart</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column p-0">
+      <div id="cartItems" class="flex-grow-1 px-3 overflow-auto"></div>
+      <div id="cartFooter" class="p-3 border-top" style="display:none;">
+        <div class="cart-total-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div class="cart-total-row"><span>Tax (8%)</span><span id="cartTax">$0.00</span></div>
+        <div class="cart-total-row grand"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        <a href="checkout.html" class="btn btn-primary-custom w-100 mt-3 justify-content-center">Proceed to Checkout <i class="fas fa-arrow-right ms-1"></i></a>
+        <a href="menu.html" class="btn btn-outline-secondary w-100 mt-2" style="border-radius:50px;">Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
